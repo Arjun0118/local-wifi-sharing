@@ -39,3 +39,14 @@ export function initialsFromName(name: string): string {
   const parts = name.trim().split(/\s+/).slice(0, 2);
   return parts.map((p) => p[0]?.toUpperCase() ?? '').join('') || '?';
 }
+
+export function firstLetter(name: string): string {
+  return name.trim().charAt(0).toUpperCase() || '?';
+}
+
+export function getTimeGreeting(date: Date = new Date()): string {
+  const hour = date.getHours();
+  if (hour < 12) return 'Good Morning';
+  if (hour < 17) return 'Good Afternoon';
+  return 'Good Evening';
+}

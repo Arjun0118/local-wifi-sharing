@@ -17,14 +17,34 @@ export const FAQ_ITEMS = [
       'No. Local WiFi sharing and private rooms both work without any sign-up — just enter a display name.',
   },
   {
-    question: 'How does local WiFi sharing work?',
+    question: 'How does a Local Room work?',
     answer:
-      'Every device that opens the app on the same WiFi network is automatically placed in the same shared space, so messages and files sync instantly without any setup.',
+      'Every device that opens the app on the same WiFi network is automatically placed in the same shared Local Room, so messages and files sync instantly with no setup and no password.',
+  },
+  {
+    question: 'How does a Private Room work?',
+    answer:
+      'Create a Private Room to get a unique Room ID and password. Share both with anyone, anywhere, and they can join over the internet — not just your local network.',
   },
   {
     question: 'Can I share files, not just text?',
     answer:
-      'Yes. Share images, PDFs, documents, spreadsheets, audio, video, and more — with drag-and-drop upload, previews, and downloads, both over local WiFi and in private rooms.',
+      'Yes. Share images, PDFs, documents, spreadsheets, audio, video, and more — with drag-and-drop upload, previews, and downloads, both in Local Rooms and Private Rooms.',
+  },
+  {
+    question: 'Is Local WiFi Share secure?',
+    answer:
+      'Local Rooms are scoped to your physical network, so outside devices never see them. Private Rooms are gated by a password only you and people you invite know.',
+  },
+  {
+    question: 'What browsers and devices are supported?',
+    answer:
+      'Any modern browser on any device — phones, tablets, laptops, desktops, any operating system. There is no app to install and no platform lock-in.',
+  },
+  {
+    question: 'Will it work on any WiFi network, including guest networks?',
+    answer:
+      'Local Rooms need devices to reach each other on the same network, so networks with "client isolation" (common on guest/public WiFi) may block it — use a Private Room instead, since that works over the internet.',
   },
   {
     question: 'Can I share text and files privately with people not on my WiFi?',

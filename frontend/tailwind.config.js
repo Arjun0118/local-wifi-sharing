@@ -4,6 +4,10 @@ export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      fontFamily: {
+        display: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        accent: ['"Marcellus SC"', 'ui-serif', 'Georgia', 'serif'],
+      },
       colors: {
         brand: {
           50: '#f0f5ff',

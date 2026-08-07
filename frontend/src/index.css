@@ -6,6 +6,7 @@
   html {
     -webkit-tap-highlight-color: transparent;
     overflow-x: hidden;
+    scroll-behavior: smooth;
   }
   body {
     @apply bg-gradient-to-br from-brand-50 via-white to-brand-100
@@ -31,5 +32,40 @@
   }
   .scrollbar-thin::-webkit-scrollbar-track {
     background: transparent;
+  }
+  .anchor-offset {
+    scroll-margin-top: 6.5rem;
+  }
+  .section-eyebrow {
+    @apply text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400;
+  }
+  .section-underline {
+    @apply block w-14 h-1 rounded-full bg-gradient-to-r from-brand-500 to-fuchsia-500 mx-auto mt-3 mb-5;
+  }
+  .typing-effect {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    vertical-align: bottom;
+    width: 0;
+    border-right: 2px solid currentColor;
+  }
+  .typing-effect.typing-play {
+    animation: typing 1.7s steps(30, end) forwards, caret-blink 0.7s step-end 6;
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes caret-blink {
+  50% {
+    border-color: transparent;
   }
 }
