@@ -61,7 +61,7 @@ const ROOM_BREADCRUMB_JSON_LD = {
   ],
 };
 
-interface RouteMeta {
+export interface RouteMeta {
   /** React Router path. */
   routePath: string;
   /** Where the prerendered static HTML file goes, relative to dist/. */

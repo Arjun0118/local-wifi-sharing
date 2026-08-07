@@ -16,9 +16,12 @@
  * from each of these files (same hashed asset tags as the root build), so
  * React Router takes over exactly as before once JS loads.
  *
- * Route content lives in src/lib/routeMeta.ts — the single source of truth
- * also used by the <SEO> component at runtime, so this script can't drift
- * from what's actually rendered client-side.
+ * Route content lives in src/lib/routeMeta.ts (eager pages) and
+ * src/lib/contentRouteMeta.ts (lazy content pages), merged at build time
+ * by src/lib/allRoutesMeta.ts — the same data the <SEO> component reads
+ * at runtime, so this script can't drift from what's actually rendered
+ * client-side. allRoutesMeta.ts is never imported by any browser page; it
+ * exists solely so this script has one complete map to walk.
  */
 import { build } from 'esbuild';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -31,7 +34,7 @@ const distDir = path.join(frontendRoot, 'dist');
 
 async function loadRouteMeta() {
   const result = await build({
-    entryPoints: [path.join(frontendRoot, 'src/lib/routeMeta.ts')],
+    entryPoints: [path.join(frontendRoot, 'src/lib/allRoutesMeta.ts')],
     bundle: true,
     format: 'esm',
     platform: 'node',
@@ -74,10 +77,10 @@ function buildHeadExtras({ siteName, title, description, keywords, url, image })
 }
 
 async function main() {
-  const { ROUTES_META, SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } = await loadRouteMeta();
+  const { ALL_ROUTES_META, SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } = await loadRouteMeta();
   const template = await readFile(path.join(distDir, 'index.html'), 'utf8');
 
-  for (const route of Object.values(ROUTES_META)) {
+  for (const route of Object.values(ALL_ROUTES_META)) {
     const fullTitle = route.title.includes(SITE_NAME) ? route.title : `${route.title} — ${SITE_NAME}`;
     const url = `${SITE_URL}${route.routePath}`;
 

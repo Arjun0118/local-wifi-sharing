@@ -3,5 +3,22 @@ Allow: /
 Allow: /wifi
 Allow: /room
 Disallow: /room/*
+Allow: /features
+Allow: /features/local-wifi-sharing
+Allow: /features/private-rooms
+Allow: /features/file-sharing
+Allow: /features/image-sharing
+Allow: /features/video-sharing
+Allow: /features/live-chat
+Allow: /features/shared-notes
+Allow: /features/qr-sharing
+Allow: /features/invite-links
+Allow: /features/real-time-collaboration
+Allow: /how-it-works
+Allow: /faq
+Allow: /about
+Allow: /contact
+Allow: /privacy
+Allow: /terms
 
 Sitemap: https://localwifishare.netlify.app/sitemap.xml
