@@ -74,24 +74,25 @@ export default function LanRoomPage() {
 
       <ToastStack toasts={toasts} />
 
-      {/* Desktop header banner */}
-      <div className="hidden md:flex justify-center px-4 pt-2">
-        <AdSlot slot="header-banner" width={970} height={90} />
-      </div>
-      <div className="flex md:hidden justify-center px-3 pt-2">
-        <AdSlot slot="mobile-top-banner" width={320} height={100} />
-      </div>
-
-      <header className="sticky top-0 z-20 backdrop-blur-xl bg-white/40 dark:bg-slate-950/40 border-b border-white/30 dark:border-slate-800/50 mt-2">
+      <header className="sticky top-0 z-20 backdrop-blur-xl bg-white/40 dark:bg-slate-950/40 border-b border-white/30 dark:border-slate-800/50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <Link to="/" className="text-2xl" aria-label="Local WiFi Share home">📶</Link>
-            <div>
-              <h1 className="font-bold text-base sm:text-lg leading-tight">Local WiFi Share</h1>
-              <p className="text-[11px] text-slate-400 leading-tight hidden sm:block">
-                Real-time WiFi sharing — text &amp; files, live for everyone on this network
-              </p>
-            </div>
+          <div className="flex items-center gap-2 min-w-0">
+            <Link
+              to="/"
+              aria-label="Back to home"
+              className="flex items-center justify-center w-8 h-8 rounded-full text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-white/60 dark:hover:bg-slate-800/60 transition shrink-0"
+            >
+              <span aria-hidden className="text-lg">←</span>
+            </Link>
+            <Link to="/" className="flex items-center gap-2 min-w-0" aria-label="Local WiFi Share home">
+              <span className="text-2xl">📶</span>
+              <span className="hidden sm:block">
+                <span className="block font-bold text-base sm:text-lg leading-tight">Local WiFi Share</span>
+                <span className="block text-[11px] text-slate-400 leading-tight">
+                  Real-time WiFi sharing — text &amp; files, live for everyone on this network
+                </span>
+              </span>
+            </Link>
           </div>
 
           <div className="flex items-center gap-2 flex-wrap justify-end">
@@ -105,8 +106,9 @@ export default function LanRoomPage() {
       </header>
 
       <main className="max-w-4xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 xl:grid-cols-[160px_minmax(0,1fr)_160px] gap-6">
-        <aside className="hidden xl:flex justify-center">
-          <AdSlot slot="left-sidebar" width={160} height={600} className="sticky top-24" />
+        <aside className="hidden xl:flex flex-col gap-5 items-center sticky top-24 self-start">
+          <AdSlot slot="left-sidebar-top" width={160} height={290} />
+          <AdSlot slot="left-sidebar-bottom" width={160} height={290} />
         </aside>
 
         <div className="flex flex-col gap-6 min-w-0">
@@ -141,8 +143,9 @@ export default function LanRoomPage() {
           />
         </div>
 
-        <aside className="hidden xl:flex justify-center">
-          <AdSlot slot="right-sidebar" width={160} height={600} className="sticky top-24" />
+        <aside className="hidden xl:flex flex-col gap-5 items-center sticky top-24 self-start">
+          <AdSlot slot="right-sidebar-top" width={160} height={290} />
+          <AdSlot slot="right-sidebar-bottom" width={160} height={290} />
         </aside>
       </main>
 
