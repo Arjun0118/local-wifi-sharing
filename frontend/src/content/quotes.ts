@@ -6,42 +6,42 @@ export interface MahabharataQuote {
 export const MAHABHARATA_QUOTES: MahabharataQuote[] = [
   {
     text: 'Whatever you do, do it with all your might. Work at it, early and late, in season and out of season.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'There is no gift greater than the gift of knowledge shared freely with others.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'Union is strength; a single stick is easily broken, but not so a bundle of many sticks.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'The wise adapt themselves to circumstances, as water molds itself to the pitcher.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'A friend in need, who comes and helps when help is asked, is a true friend.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'Time is short, and the world is wide; act now, for the moment does not return.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'Speak the truth which is pleasant; do not speak unpleasant truths, nor pleasant falsehoods.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'What is not found here is found nowhere else; and what is not here, exists nowhere.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'He who gives at the right moment, to the right person, gives twice.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
   {
     text: 'Small acts of connection, done instantly and without hesitation, carry the weight of great deeds.',
-    source: 'AI Prasanna',
+    source: 'Mahabharata',
   },
 ];
