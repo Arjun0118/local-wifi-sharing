@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import ContentPageLayout from '../components/site/ContentPageLayout';
+import LegalPageLayout from '../components/site/LegalPageLayout';
 import SEO from '../components/SEO';
 import { CONTENT_ROUTES_META } from '../lib/contentRouteMeta';
 
@@ -164,19 +164,24 @@ export default function PrivacyPage() {
   return (
     <>
       <SEO title={meta.title} description={meta.description} keywords={meta.keywords} path={meta.routePath} jsonLd={meta.jsonLd} />
-      <ContentPageLayout breadcrumbs={[{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy' }]} activePath="/privacy">
-        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight mb-1">Privacy Policy</h1>
-        <p className="text-xs text-slate-400 dark:text-slate-500 mb-8">Last updated: {LAST_UPDATED}</p>
-
+      <LegalPageLayout
+        eyebrow="Legal"
+        title="Privacy Policy"
+        description="What Local WiFi Share collects, what it doesn't, and how your data is handled."
+        lastUpdated={LAST_UPDATED}
+      >
         <div className="space-y-8">
           {SECTIONS.map((s) => (
-            <section key={s.title}>
-              <h2 className="text-lg font-bold mb-2">{s.title}</h2>
-              <div className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{s.body}</div>
+            <section
+              key={s.title}
+              className="pb-8 border-b border-slate-200/60 dark:border-slate-700/60 last:border-0 last:pb-0"
+            >
+              <h2 className="font-display text-lg sm:text-xl font-bold tracking-tight mb-2.5">{s.title}</h2>
+              <div className="text-[15px] text-slate-600 dark:text-slate-300 leading-relaxed">{s.body}</div>
             </section>
           ))}
         </div>
-      </ContentPageLayout>
+      </LegalPageLayout>
     </>
   );
 }
