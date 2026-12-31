@@ -10,6 +10,7 @@ const QUICK_LINKS = [
 const LEGAL_LINKS = [
   { label: 'Privacy Policy', href: '/privacy' },
   { label: 'Terms & Conditions', href: '/terms' },
+  { label: 'Disclaimer', href: '/disclaimer' },
   { label: 'Contact', href: '/contact' },
 ];
 
