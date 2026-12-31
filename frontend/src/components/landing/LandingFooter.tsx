@@ -2,16 +2,17 @@ import { Link } from 'react-router-dom';
 import { useDisplayName } from '../../hooks/useDisplayName';
 
 const QUICK_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Features', href: '#features' },
-  { label: 'Benefits', href: '#benefits' },
-  { label: 'Working', href: '#working' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Features', href: '/features' },
+  { label: 'How It Works', href: '/how-it-works' },
+  { label: 'FAQ', href: '/faq' },
 ];
 
 const LEGAL_LINKS = [
   { label: 'Privacy Policy', href: '/privacy' },
   { label: 'Terms & Conditions', href: '/terms' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Disclaimer', href: '/disclaimer' },
+  { label: 'Contact Us', href: '/contact' },
 ];
 
 export default function LandingFooter() {
@@ -41,17 +42,17 @@ export default function LandingFooter() {
 
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3">
-              Quick Links
+              Explore
             </h3>
             <ul className="space-y-2">
               {QUICK_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a
-                    href={link.href}
+                  <Link
+                    to={link.href}
                     className="text-sm text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 transition"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

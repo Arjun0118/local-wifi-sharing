@@ -20,7 +20,7 @@ import { buildBreadcrumbJsonLd, buildFaqJsonLd } from './structuredData';
 import { FEATURES, FeatureSlug, featureBreadcrumbItems } from '../content/features';
 import { FAQ_CATEGORIES } from '../content/faq';
 
-type StaticContentRouteKey = 'featuresHub' | 'howItWorks' | 'faq' | 'about' | 'contact' | 'privacy' | 'terms';
+type StaticContentRouteKey = 'featuresHub' | 'howItWorks' | 'faq' | 'about' | 'contact' | 'privacy' | 'terms' | 'disclaimer';
 type FeatureRouteKey = `feature-${FeatureSlug}`;
 export type ContentRouteKey = StaticContentRouteKey | FeatureRouteKey;
 
@@ -95,6 +95,14 @@ export const CONTENT_ROUTES_META: Record<ContentRouteKey, RouteMeta> = {
     description: 'Terms and conditions for using Local WiFi Share, including acceptable use, content responsibility, and room/data deletion policy.',
     keywords: ['local wifi share terms', 'wifi share terms of use'],
     jsonLd: [buildBreadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Terms & Conditions', path: '/terms' }], SITE_URL)],
+  },
+  disclaimer: {
+    routePath: '/disclaimer',
+    outFile: 'disclaimer/index.html',
+    title: 'Disclaimer — Local WiFi Share',
+    description: 'Disclaimer for Local WiFi Share covering ephemeral sharing, user-generated content, external links, and Google AdSense advertising.',
+    keywords: ['local wifi share disclaimer', 'wifi share legal disclaimer'],
+    jsonLd: [buildBreadcrumbJsonLd([{ name: 'Home', path: '/' }, { name: 'Disclaimer', path: '/disclaimer' }], SITE_URL)],
   },
 
   ...(Object.fromEntries(

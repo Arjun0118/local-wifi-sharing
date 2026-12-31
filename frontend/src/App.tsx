@@ -15,6 +15,7 @@ const AboutPage = lazy(() => import('./pages/AboutPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
+const DisclaimerPage = lazy(() => import('./pages/DisclaimerPage'));
 
 export default function App() {
   return (
@@ -88,6 +89,14 @@ export default function App() {
         element={
           <Suspense fallback={<RouteLoadingFallback />}>
             <TermsPage />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/disclaimer"
+        element={
+          <Suspense fallback={<RouteLoadingFallback />}>
+            <DisclaimerPage />
           </Suspense>
         }
       />

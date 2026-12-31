@@ -4,7 +4,7 @@ import LegalPageLayout from '../components/site/LegalPageLayout';
 import SEO from '../components/SEO';
 import { CONTENT_ROUTES_META } from '../lib/contentRouteMeta';
 
-const CONTACT_EMAIL = 'localwifishare@gmail.com';
+const CONTACT_EMAIL = 'nagendravadladi@gmail.com';
 const LAST_UPDATED = 'August 7, 2026';
 
 interface Section {
